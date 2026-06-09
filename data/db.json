@@ -1,0 +1,2740 @@
+{
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Small Mentai Dimsum (Isi 3)",
+      "description": "Sajian Mentai Dimsum porsi kecil isi 3 pcs dengan racikan saus mentai gurih khas Plizzeat yang dibakar (torch) wangi asap.",
+      "price": 15000,
+      "category": "mentai",
+      "gallery": [
+        "/images/Plizzeat 1.jpg",
+        "/images/Plizzeat 2.jpg",
+        "/images/Plizzeat 3.jpg"
+      ],
+      "stock": 40,
+      "status": "active",
+      "bestsellerFlag": false,
+      "promoFlag": true,
+      "variants": [
+        {
+          "id": "v-1-1",
+          "name": "Original",
+          "price": 15000,
+          "stock": 12
+        },
+        {
+          "id": "v-1-2",
+          "name": "Mozzarella",
+          "price": 18000,
+          "stock": 10
+        },
+        {
+          "id": "v-1-3",
+          "name": "Original + Chili Oil",
+          "price": 16000,
+          "stock": 3
+        },
+        {
+          "id": "v-1-4",
+          "name": "Mozzarella + Chili Oil",
+          "price": 19000,
+          "stock": 5
+        }
+      ]
+    },
+    {
+      "id": "prod-2",
+      "name": "Regular Mentai Dimsum (Isi 6)",
+      "description": "Sajian Mentai Dimsum porsi sedang isi 6 pcs dengan racikan saus mentai gurih khas Plizzeat yang dibakar (torch) wangi asap.",
+      "price": 29000,
+      "category": "mentai",
+      "gallery": [
+        "/images/Plizzeat 4.jpg",
+        "/images/Plizzeat 5.jpg",
+        "/images/Plizzeat 6.jpg"
+      ],
+      "stock": 28,
+      "status": "active",
+      "bestsellerFlag": true,
+      "promoFlag": false,
+      "variants": [
+        {
+          "id": "v-2-1",
+          "name": "Original",
+          "price": 29000,
+          "stock": 0
+        },
+        {
+          "id": "v-2-2",
+          "name": "Mozzarella",
+          "price": 32000,
+          "stock": 10
+        },
+        {
+          "id": "v-2-3",
+          "name": "Original + Chili Oil",
+          "price": 30000,
+          "stock": 0
+        },
+        {
+          "id": "v-2-4",
+          "name": "Mozzarella + Chili Oil",
+          "price": 33000,
+          "stock": 5
+        }
+      ]
+    },
+    {
+      "id": "prod-3",
+      "name": "Large Mentai Dimsum (Isi 16)",
+      "description": "Sajian Mentai Dimsum porsi besar isi 16 pcs dengan racikan saus mentai gurih khas Plizzeat yang dibakar (torch) wangi asap.",
+      "price": 75000,
+      "category": "mentai",
+      "gallery": [
+        "/images/Plizzeat 7.jpg",
+        "/images/Plizzeat 8.jpg",
+        "/images/Plizzeat 9.jpg"
+      ],
+      "stock": 12,
+      "status": "active",
+      "bestsellerFlag": false,
+      "promoFlag": false,
+      "variants": [
+        {
+          "id": "v-3-1",
+          "name": "Original",
+          "price": 75000,
+          "stock": 0
+        },
+        {
+          "id": "v-3-2",
+          "name": "Mozzarella",
+          "price": 80000,
+          "stock": 5
+        },
+        {
+          "id": "v-3-3",
+          "name": "Original + Chili Oil",
+          "price": 76000,
+          "stock": 3
+        },
+        {
+          "id": "v-3-4",
+          "name": "Mozzarella + Chili Oil",
+          "price": 81000,
+          "stock": 2
+        }
+      ]
+    },
+    {
+      "id": "prod-4",
+      "name": "Small Lava Dimsum (Isi 3)",
+      "description": "Sajian Lava Dimsum pedas porsi kecil isi 3 pcs dengan saus lava merah membara yang gurih manis pedas nendang.",
+      "price": 15000,
+      "category": "lava",
+      "gallery": [
+        "/images/Plizzeat 10.jpg",
+        "/images/Plizzeat 11.jpg",
+        "/images/Plizzeat 12.jpg"
+      ],
+      "stock": 40,
+      "status": "active",
+      "bestsellerFlag": false,
+      "promoFlag": false,
+      "variants": [
+        {
+          "id": "v-4-1",
+          "name": "Original",
+          "price": 15000,
+          "stock": 12
+        },
+        {
+          "id": "v-4-2",
+          "name": "Mozzarella",
+          "price": 18000,
+          "stock": 10
+        },
+        {
+          "id": "v-4-3",
+          "name": "Original + Chili Oil",
+          "price": 16000,
+          "stock": 5
+        },
+        {
+          "id": "v-4-4",
+          "name": "Mozzarella + Chili Oil",
+          "price": 19000,
+          "stock": 5
+        }
+      ]
+    },
+    {
+      "id": "prod-5",
+      "name": "Regular Lava Dimsum (Isi 6)",
+      "description": "Sajian Lava Dimsum pedas porsi sedang isi 6 pcs dengan saus lava merah membara yang gurih manis pedas nendang.",
+      "price": 29000,
+      "category": "lava",
+      "gallery": [
+        "/images/Plizzeat 13.jpg",
+        "/images/Plizzeat 14.jpg",
+        "/images/Plizzeat 15.jpg"
+      ],
+      "stock": 30,
+      "status": "active",
+      "bestsellerFlag": true,
+      "promoFlag": false,
+      "variants": [
+        {
+          "id": "v-5-1",
+          "name": "Original",
+          "price": 29000,
+          "stock": 13
+        },
+        {
+          "id": "v-5-2",
+          "name": "Mozzarella",
+          "price": 32000,
+          "stock": 10
+        },
+        {
+          "id": "v-5-3",
+          "name": "Original + Chili Oil",
+          "price": 30000,
+          "stock": 5
+        },
+        {
+          "id": "v-5-4",
+          "name": "Mozzarella + Chili Oil",
+          "price": 33000,
+          "stock": 4
+        }
+      ]
+    },
+    {
+      "id": "prod-6",
+      "name": "Large Lava Dimsum (Isi 16)",
+      "description": "Sajian Lava Dimsum pedas porsi besar isi 16 pcs dengan saus lava merah membara yang gurih manis pedas nendang.",
+      "price": 75000,
+      "category": "lava",
+      "gallery": [
+        "/images/Plizzeat 16.jpg",
+        "/images/Plizzeat 17.jpg",
+        "/images/Plizzeat 18.jpg"
+      ],
+      "stock": 15,
+      "status": "active",
+      "bestsellerFlag": false,
+      "promoFlag": true,
+      "variants": [
+        {
+          "id": "v-6-1",
+          "name": "Original",
+          "price": 75000,
+          "stock": 0
+        },
+        {
+          "id": "v-6-2",
+          "name": "Mozzarella",
+          "price": 80000,
+          "stock": 5
+        },
+        {
+          "id": "v-6-3",
+          "name": "Original + Chili Oil",
+          "price": 76000,
+          "stock": 3
+        },
+        {
+          "id": "v-6-4",
+          "name": "Mozzarella + Chili Oil",
+          "price": 81000,
+          "stock": 2
+        }
+      ]
+    },
+    {
+      "id": "prod-7",
+      "name": "Regular Mentai Mix Lava (Isi 6)",
+      "description": "Perpaduan unik rasa gurih dari saus mentai panggang dengan saus lava pedas membara, isi 6 pcs dimsum premium.",
+      "price": 29000,
+      "category": "mix-lava",
+      "gallery": [
+        "/images/Plizzeat 19.jpg",
+        "/images/Plizzeat 20.jpg",
+        "/images/Plizzeat 21.jpg"
+      ],
+      "stock": 30,
+      "status": "active",
+      "bestsellerFlag": false,
+      "promoFlag": false,
+      "variants": [
+        {
+          "id": "v-7-1",
+          "name": "Original",
+          "price": 29000,
+          "stock": 12
+        },
+        {
+          "id": "v-7-2",
+          "name": "Mozzarella",
+          "price": 32000,
+          "stock": 10
+        },
+        {
+          "id": "v-7-3",
+          "name": "Original + Chili Oil",
+          "price": 30000,
+          "stock": 5
+        },
+        {
+          "id": "v-7-4",
+          "name": "Mozzarella + Chili Oil",
+          "price": 33000,
+          "stock": 5
+        }
+      ]
+    },
+    {
+      "id": "prod-8",
+      "name": "Large Mentai Mix Lava (Isi 16)",
+      "description": "Perpaduan unik rasa gurih dari saus mentai panggang dengan saus lava pedas membara, isi 16 pcs dimsum premium. Catatan: Untuk kemasan box size Large dikenakan biaya Rp 5.000 / box.",
+      "price": 75000,
+      "category": "mix-lava",
+      "gallery": [
+        "/images/Plizzeat 22.jpg",
+        "/images/Plizzeat 23.jpg",
+        "/images/Plizzeat 24.jpg"
+      ],
+      "stock": 15,
+      "status": "active",
+      "bestsellerFlag": false,
+      "promoFlag": false,
+      "variants": [
+        {
+          "id": "v-8-1",
+          "name": "Original",
+          "price": 75000,
+          "stock": 1
+        },
+        {
+          "id": "v-8-2",
+          "name": "Mozzarella",
+          "price": 80000,
+          "stock": 5
+        },
+        {
+          "id": "v-8-3",
+          "name": "Original + Chili Oil",
+          "price": 76000,
+          "stock": 3
+        },
+        {
+          "id": "v-8-4",
+          "name": "Mozzarella + Chili Oil",
+          "price": 81000,
+          "stock": 2
+        }
+      ]
+    },
+    {
+      "id": "prod-9",
+      "name": "Siomay Dimsum (Isi 4)",
+      "description": "Siomay kukus hangat isi 4 pcs dengan kandungan 98% daging ayam premium murni khas Plizzeat, super gurih melimpah.",
+      "price": 15000,
+      "category": "original",
+      "gallery": [
+        "/images/Plizzeat 25.jpg",
+        "/images/Plizzeat 26.jpg",
+        "/images/Plizzeat 27.jpg"
+      ],
+      "stock": 40,
+      "status": "active",
+      "bestsellerFlag": true,
+      "promoFlag": false,
+      "variants": [
+        {
+          "id": "v-9-1",
+          "name": "Original",
+          "price": 15000,
+          "stock": 38
+        }
+      ]
+    },
+    {
+      "id": "prod-10",
+      "name": "Birthday Treat Dimsum Large",
+      "description": "Paket kado ulang tahun spesial! Isi 16 pcs Dimsum Large (Mentai / Lava / Mix) dengan hiasan topper dan lilin cantik.",
+      "price": 80000,
+      "category": "birthday",
+      "gallery": [
+        "/images/Plizzeat 28.jpg",
+        "/images/Plizzeat 29.jpg",
+        "/images/Plizzeat 30.jpg"
+      ],
+      "stock": 11,
+      "status": "active",
+      "bestsellerFlag": false,
+      "promoFlag": false,
+      "variants": [
+        {
+          "id": "v-10-1",
+          "name": "Original",
+          "price": 80000,
+          "stock": 1
+        },
+        {
+          "id": "v-10-2",
+          "name": "Mozzarella",
+          "price": 85000,
+          "stock": 3
+        },
+        {
+          "id": "v-10-3",
+          "name": "Original + Chili Oil",
+          "price": 81000,
+          "stock": 1
+        },
+        {
+          "id": "v-10-4",
+          "name": "Mozzarella + Chili Oil",
+          "price": 86000,
+          "stock": 1
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Mentai Dimsum",
+      "slug": "mentai",
+      "image": "/images/Plizzeat 1.jpg"
+    },
+    {
+      "id": "cat-2",
+      "name": "Lava Dimsum",
+      "slug": "lava",
+      "image": "/images/Plizzeat 10.jpg"
+    },
+    {
+      "id": "cat-3",
+      "name": "Mentai Mix Lava",
+      "slug": "mix-lava",
+      "image": "/images/Plizzeat 19.jpg"
+    },
+    {
+      "id": "cat-4",
+      "name": "Original Dimsum",
+      "slug": "original",
+      "image": "/images/Plizzeat 25.jpg"
+    },
+    {
+      "id": "cat-5",
+      "name": "Birthday Treat",
+      "slug": "birthday",
+      "image": "/images/Plizzeat 28.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1",
+      "invoiceNumber": "INV-2026-0001",
+      "customerName": "Rifky Zufari",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerPhone": "085799998888",
+      "customerNotes": "Minta tambahin saus merah extra pedas ya kak",
+      "items": [
+        {
+          "productId": "prod-9",
+          "variantId": "v-9-1",
+          "name": "Siomay Dimsum (Isi 4)",
+          "variantName": "Original",
+          "price": 15000,
+          "quantity": 2,
+          "image": "/images/Plizzeat 25.jpg"
+        }
+      ],
+      "totalPrice": 30000,
+      "status": "Completed",
+      "createdAt": "2026-06-05T15:30:00Z"
+    },
+    {
+      "id": "ord-2",
+      "invoiceNumber": "INV-2026-0002",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "lada",
+      "items": [
+        {
+          "productId": "prod-2",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "",
+          "price": 29000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 4.jpg"
+        },
+        {
+          "productId": "prod-1",
+          "variantId": "v-1-3",
+          "name": "Small Mentai Dimsum (Isi 3)",
+          "variantName": "Original + Chili Oil",
+          "price": 16000,
+          "quantity": 2,
+          "image": "/images/Plizzeat 1.jpg"
+        }
+      ],
+      "totalPrice": 61000,
+      "status": "Completed",
+      "createdAt": "2026-06-08T04:34:32.697Z"
+    },
+    {
+      "id": "ord-3",
+      "invoiceNumber": "INV-2026-0003",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-9",
+          "name": "Siomay Dimsum (Isi 4)",
+          "variantName": "",
+          "price": 15000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 25.jpg"
+        },
+        {
+          "productId": "prod-5",
+          "name": "Regular Lava Dimsum (Isi 6)",
+          "variantName": "",
+          "price": 29000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 13.jpg"
+        }
+      ],
+      "totalPrice": 44000,
+      "status": "Cancelled",
+      "createdAt": "2026-06-08T04:42:59.896Z"
+    },
+    {
+      "id": "ord-4",
+      "invoiceNumber": "INV-2026-0004",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-3",
+          "name": "Large Mentai Dimsum (Isi 16)",
+          "variantName": "",
+          "price": 75000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 7.jpg"
+        }
+      ],
+      "totalPrice": 75000,
+      "status": "Cancelled",
+      "createdAt": "2026-06-08T04:44:38.245Z"
+    },
+    {
+      "id": "ord-5",
+      "invoiceNumber": "INV-2026-0005",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Small Mentai Dimsum (Isi 3)",
+          "variantName": "",
+          "price": 15000,
+          "quantity": 15,
+          "image": "/images/Plizzeat 1.jpg"
+        }
+      ],
+      "totalPrice": 225000,
+      "status": "Cancelled",
+      "createdAt": "2026-06-08T05:00:59.818Z"
+    },
+    {
+      "id": "ord-6",
+      "invoiceNumber": "INV-2026-0006",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "adad",
+      "items": [
+        {
+          "productId": "prod-2",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "",
+          "price": 29000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 4.jpg"
+        },
+        {
+          "productId": "prod-3",
+          "name": "Large Mentai Dimsum (Isi 16)",
+          "variantName": "",
+          "price": 75000,
+          "quantity": 3,
+          "image": "/images/Plizzeat 7.jpg"
+        }
+      ],
+      "totalPrice": 254000,
+      "status": "Completed",
+      "createdAt": "2026-06-08T05:07:38.439Z"
+    },
+    {
+      "id": "ord-7",
+      "invoiceNumber": "INV-2026-0007",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-1",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original",
+          "price": 29000,
+          "quantity": 2,
+          "image": "/images/Plizzeat 4.jpg"
+        },
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-3",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original + Chili Oil",
+          "price": 30000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 4.jpg"
+        }
+      ],
+      "status": "Completed",
+      "createdAt": "2026-06-08T08:06:33.430Z",
+      "totalPrice": 88000
+    },
+    {
+      "id": "ord-8",
+      "invoiceNumber": "INV-2026-0008",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "adada",
+      "items": [
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-1",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original",
+          "price": 29000,
+          "quantity": 2,
+          "image": "/images/Plizzeat 4.jpg"
+        },
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-3",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original + Chili Oil",
+          "price": 30000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 4.jpg"
+        }
+      ],
+      "status": "Completed",
+      "createdAt": "2026-06-08T08:06:44.827Z",
+      "totalPrice": 88000
+    },
+    {
+      "id": "ord-9",
+      "invoiceNumber": "INV-2026-0009",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-1",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original",
+          "price": 29000,
+          "quantity": 2,
+          "image": "/images/Plizzeat 4.jpg"
+        },
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-3",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original + Chili Oil",
+          "price": 30000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 4.jpg"
+        }
+      ],
+      "status": "Completed",
+      "createdAt": "2026-06-08T08:06:47.337Z",
+      "totalPrice": 88000
+    },
+    {
+      "id": "ord-10",
+      "invoiceNumber": "INV-2026-0010",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-1",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original",
+          "price": 29000,
+          "quantity": 2,
+          "image": "/images/Plizzeat 4.jpg"
+        },
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-3",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original + Chili Oil",
+          "price": 30000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 4.jpg"
+        }
+      ],
+      "status": "Completed",
+      "createdAt": "2026-06-08T08:06:49.449Z",
+      "totalPrice": 88000
+    },
+    {
+      "id": "ord-11",
+      "invoiceNumber": "INV-2026-0011",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-1",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original",
+          "price": 29000,
+          "quantity": 2,
+          "image": "/images/Plizzeat 4.jpg"
+        },
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-3",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original + Chili Oil",
+          "price": 30000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 4.jpg"
+        }
+      ],
+      "status": "Completed",
+      "createdAt": "2026-06-08T08:07:29.888Z",
+      "totalPrice": 88000
+    },
+    {
+      "id": "ord-12",
+      "invoiceNumber": "INV-2026-0012",
+      "customerName": "Rifky aja",
+      "customerPhone": "085703810695",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-1",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original",
+          "price": 29000,
+          "quantity": 2,
+          "image": "/images/Plizzeat 4.jpg"
+        },
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-3",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original + Chili Oil",
+          "price": 30000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 4.jpg"
+        }
+      ],
+      "status": "Completed",
+      "createdAt": "2026-06-08T08:07:47.784Z",
+      "totalPrice": 88000
+    },
+    {
+      "id": "ord-13",
+      "invoiceNumber": "INV-2026-0013",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-1",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original",
+          "price": 29000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 4.jpg"
+        }
+      ],
+      "status": "Completed",
+      "createdAt": "2026-06-08T08:22:44.429Z",
+      "totalPrice": 29000
+    },
+    {
+      "id": "ord-14",
+      "invoiceNumber": "INV-2026-0014",
+      "customerName": "Test",
+      "customerPhone": "08123456789",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "test flow",
+      "items": [
+        {
+          "productId": "prod-1",
+          "variantId": "v-1-1",
+          "name": "Small Mentai Dimsum (Isi 3)",
+          "variantName": "Original",
+          "price": 15000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 1.jpg"
+        }
+      ],
+      "totalPrice": 15000,
+      "status": "Cancelled",
+      "createdAt": "2026-06-08T09:04:20.161Z"
+    },
+    {
+      "id": "ord-15",
+      "invoiceNumber": "INV-2026-0015",
+      "customerName": "Flow Test",
+      "customerPhone": "08111111111",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Automated flow test",
+      "items": [
+        {
+          "productId": "prod-1",
+          "variantId": "v-1-1",
+          "name": "Small Mentai Dimsum (Isi 3)",
+          "variantName": "Original",
+          "price": 15000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 1.jpg"
+        }
+      ],
+      "totalPrice": 15000,
+      "status": "Completed",
+      "createdAt": "2026-06-08T09:09:45.304Z"
+    },
+    {
+      "id": "ord-16",
+      "invoiceNumber": "INV-2026-0016",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-1",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original",
+          "price": 29000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 4.jpg"
+        },
+        {
+          "productId": "prod-3",
+          "variantId": "v-3-1",
+          "name": "Large Mentai Dimsum (Isi 16)",
+          "variantName": "Original",
+          "price": 75000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 7.jpg"
+        },
+        {
+          "productId": "prod-4",
+          "variantId": "v-4-1",
+          "name": "Small Lava Dimsum (Isi 3)",
+          "variantName": "Original",
+          "price": 15000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 10.jpg"
+        }
+      ],
+      "totalPrice": 119000,
+      "status": "Cancelled",
+      "createdAt": "2026-06-08T09:15:22.279Z"
+    },
+    {
+      "id": "ord-17",
+      "invoiceNumber": "INV-2026-0017",
+      "customerName": "Role Test",
+      "customerPhone": "08123",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-1",
+          "variantId": "v-1-1",
+          "name": "Small Mentai Dimsum (Isi 3)",
+          "variantName": "Original",
+          "price": 12750,
+          "quantity": 1,
+          "image": "/images/Plizzeat 1.jpg"
+        }
+      ],
+      "totalPrice": 12750,
+      "status": "Completed",
+      "createdAt": "2026-06-08T09:32:28.693Z"
+    },
+    {
+      "id": "ord-18",
+      "invoiceNumber": "INV-2026-0018",
+      "customerName": "Alex",
+      "customerPhone": "085703810695",
+      "customerEmail": "Alexaja@gmail.com",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-1",
+          "variantId": "v-1-1",
+          "name": "Small Mentai Dimsum (Isi 3)",
+          "variantName": "Original",
+          "price": 12750,
+          "quantity": 4,
+          "image": "/images/Plizzeat 1.jpg"
+        },
+        {
+          "productId": "prod-2",
+          "variantId": "v-2-1",
+          "name": "Regular Mentai Dimsum (Isi 6)",
+          "variantName": "Original",
+          "price": 29000,
+          "quantity": 2,
+          "image": "/images/Plizzeat 4.jpg"
+        },
+        {
+          "productId": "prod-3",
+          "variantId": "v-3-1",
+          "name": "Large Mentai Dimsum (Isi 16)",
+          "variantName": "Original",
+          "price": 75000,
+          "quantity": 4,
+          "image": "/images/Plizzeat 7.jpg"
+        },
+        {
+          "productId": "prod-4",
+          "variantId": "v-4-1",
+          "name": "Small Lava Dimsum (Isi 3)",
+          "variantName": "Original",
+          "price": 15000,
+          "quantity": 6,
+          "image": "/images/Plizzeat 10.jpg"
+        },
+        {
+          "productId": "prod-8",
+          "variantId": "v-8-1",
+          "name": "Large Mentai Mix Lava (Isi 16)",
+          "variantName": "Original",
+          "price": 75000,
+          "quantity": 4,
+          "image": "/images/Plizzeat 22.jpg"
+        },
+        {
+          "productId": "prod-7",
+          "variantId": "v-7-1",
+          "name": "Regular Mentai Mix Lava (Isi 6)",
+          "variantName": "Original",
+          "price": 29000,
+          "quantity": 3,
+          "image": "/images/Plizzeat 19.jpg"
+        },
+        {
+          "productId": "prod-6",
+          "variantId": "v-6-1",
+          "name": "Large Lava Dimsum (Isi 16)",
+          "variantName": "Original",
+          "price": 75000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 16.jpg"
+        },
+        {
+          "productId": "prod-5",
+          "variantId": "v-5-1",
+          "name": "Regular Lava Dimsum (Isi 6)",
+          "variantName": "Original",
+          "price": 29000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 13.jpg"
+        },
+        {
+          "productId": "prod-9",
+          "variantId": "v-9-1",
+          "name": "Siomay Dimsum (Isi 4)",
+          "variantName": "Original",
+          "price": 15000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 25.jpg"
+        },
+        {
+          "productId": "prod-10",
+          "variantId": "v-10-1",
+          "name": "Birthday Treat Dimsum Large",
+          "variantName": "Original",
+          "price": 80000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 28.jpg"
+        }
+      ],
+      "totalPrice": 1085000,
+      "status": "Completed",
+      "createdAt": "2026-06-08T09:35:25.584Z"
+    },
+    {
+      "id": "ord-19",
+      "invoiceNumber": "INV-2026-0019",
+      "customerName": "Alex",
+      "customerPhone": "085703810695",
+      "customerEmail": "Alexaja@gmail.com",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-1",
+          "variantId": "v-1-1",
+          "name": "Small Mentai Dimsum (Isi 3)",
+          "variantName": "Original",
+          "price": 12750,
+          "quantity": 1,
+          "image": "/images/Plizzeat 1.jpg"
+        },
+        {
+          "productId": "prod-3",
+          "variantId": "v-3-1",
+          "name": "Large Mentai Dimsum (Isi 16)",
+          "variantName": "Original",
+          "price": 75000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 7.jpg"
+        }
+      ],
+      "totalPrice": 87750,
+      "status": "Completed",
+      "createdAt": "2026-06-08T09:41:58.287Z"
+    },
+    {
+      "id": "ord-20",
+      "invoiceNumber": "INV-2026-0020",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-10",
+          "variantId": "v-10-1",
+          "name": "Birthday Treat Dimsum Large",
+          "variantName": "Original",
+          "price": 80000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 28.jpg"
+        }
+      ],
+      "totalPrice": 80000,
+      "status": "Cancelled",
+      "createdAt": "2026-06-09T04:06:10.407Z"
+    },
+    {
+      "id": "ord-21",
+      "invoiceNumber": "INV-2026-0021",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-1",
+          "variantId": "v-1-1",
+          "name": "Small Mentai Dimsum (Isi 3)",
+          "variantName": "Original",
+          "price": 12750,
+          "quantity": 1,
+          "image": "/images/Plizzeat 1.jpg"
+        }
+      ],
+      "totalPrice": 12750,
+      "status": "Completed",
+      "createdAt": "2026-06-09T04:10:50.680Z"
+    },
+    {
+      "id": "ord-22",
+      "invoiceNumber": "INV-2026-0022",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-10",
+          "variantId": "v-10-1",
+          "name": "Birthday Treat Dimsum Large",
+          "variantName": "Original",
+          "price": 80000,
+          "quantity": 3,
+          "image": "/images/Plizzeat 28.jpg"
+        },
+        {
+          "productId": "prod-9",
+          "variantId": "v-9-1",
+          "name": "Siomay Dimsum (Isi 4)",
+          "variantName": "Original",
+          "price": 15000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 25.jpg"
+        },
+        {
+          "productId": "prod-5",
+          "variantId": "v-5-1",
+          "name": "Regular Lava Dimsum (Isi 6)",
+          "variantName": "Original",
+          "price": 29000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 13.jpg"
+        },
+        {
+          "productId": "prod-6",
+          "variantId": "v-6-1",
+          "name": "Large Lava Dimsum (Isi 16)",
+          "variantName": "Original",
+          "price": 63750,
+          "quantity": 4,
+          "image": "/images/Plizzeat 16.jpg"
+        }
+      ],
+      "totalPrice": 539000,
+      "status": "Completed",
+      "createdAt": "2026-06-09T05:13:35.710Z"
+    },
+    {
+      "id": "ord-23",
+      "invoiceNumber": "INV-2026-0023",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-4",
+          "variantId": "v-4-1",
+          "name": "Small Lava Dimsum (Isi 3)",
+          "variantName": "Original",
+          "price": 15000,
+          "quantity": 2,
+          "image": "/images/Plizzeat 10.jpg"
+        }
+      ],
+      "totalPrice": 30000,
+      "status": "Completed",
+      "createdAt": "2026-06-09T05:36:03.639Z"
+    },
+    {
+      "id": "ord-24",
+      "invoiceNumber": "INV-2026-0024",
+      "customerName": "Rifky Zufari",
+      "customerPhone": "085799998888",
+      "customerEmail": "rifky.zufari@mhs.itenas.ac.id",
+      "customerNotes": "Tanpa catatan tambahan",
+      "items": [
+        {
+          "productId": "prod-5",
+          "variantId": "v-5-4",
+          "name": "Regular Lava Dimsum (Isi 6)",
+          "variantName": "Mozzarella + Chili Oil",
+          "price": 33000,
+          "quantity": 1,
+          "image": "/images/Plizzeat 13.jpg"
+        }
+      ],
+      "totalPrice": 33000,
+      "status": "Waiting Confirmation",
+      "createdAt": "2026-06-09T05:41:33.339Z"
+    }
+  ],
+  "blogs": [
+    {
+      "id": "blog-1",
+      "slug": "cara-mengukus-dimsum-yang-benar",
+      "title": "Cara Mengukus Dimsum yang Benar Agar Kulit Tetap Lembut dan Kenyal",
+      "excerpt": "Banyak orang mengeluh kulit dimsum mereka mengeras saat dikukus di rumah. Simak 5 rahasia chef Plizzeat untuk hasil maksimal.",
+      "content": "Mengukus dimsum terlihat sepele, namun ada teknik khusus agar kulit kembang tahu atau kulit gandum transparan tidak mengering atau pecah. \n\n1. **Gunakan Daun Pisang atau Kol**: Alasi kukusan bambu dengan daun pisang berlubang atau lembaran kol agar uap panas bersirkulasi lancar dan dimsum tidak lengket.\n\n2. **Olesi Minyak Tipis**: Sebelum menata dimsum, sapukan minyak bawang putih tipis pada alas kulit dimsum.\n\n3. **Uap Harus Panas Maksimal**: Pastikan air di kukusan sudah mendidih hebat dan menghasilkan uap tebal sebelum dimsum dimasukkan.\n\n4. **Durasi Tepat**: Jangan overcook! Dimsum matang dalam 8-10 menit. Hakau hanya perlu 6-7 menit.\n\nIkuti terus blog Plizzeat Bandung untuk tips kuliner premium lainnya!",
+      "featuredImage": "/images/Plizzeat 3.jpg",
+      "author": "Chef Plizzeat",
+      "category": "Dapur Tips",
+      "tags": [
+        "dimsum",
+        "mengukus",
+        "tips masak",
+        "plizzeat"
+      ],
+      "createdAt": "2026-06-01T10:00:00Z",
+      "seoTitle": "Cara Mengukus Dimsum yang Benar dan Lembut - Plizzeat",
+      "seoDescription": "Temukan tips profesional cara mengukus dimsum agar kulit tetap lembut, transparan, kenyal, dan tidak lengket ala Plizzeat Bandung."
+    },
+    {
+      "id": "blog-2",
+      "slug": "tips-menyimpan-frozen-dimsum",
+      "title": "Tips Menyimpan Frozen Dimsum Agar Bertahan Hingga 3 Bulan Tanpa Pengawet",
+      "excerpt": "Frozen dimsum Plizzeat dibuat tanpa pengawet sintetik. Ini metode penyimpanan freezer yang wajib Anda tahu.",
+      "content": "Menyimpan makanan beku (frozen food) tanpa merusak cita rasanya membutuhkan trik tersendiri. Terutama untuk dimsum premium Plizzeat yang murni menggunakan bahan segar.\n\n1. **Deep Freeze Segera**: Jangan diamkan dimsum di suhu ruang terlalu lama setelah dibeli. Segera masukkan freezer dengan suhu minimal -18°C.\n\n2. **Wadah Kedap Udara (Vakum)**: Kurangi kontak dengan udara untuk menghindari 'freezer burn' yang menyebabkan daging menjadi kering.\n\n3. **Jangan Membekukan Ulang**: Ambil porsi secukupnya yang ingin dimakan, lalu kukus langsung. Hindari mencairkan lalu memasukkan kembali sisa dimsum ke freezer karena bakteri dapat bermultiplikasi silih berganti.\n\nKunjungi gerai kami di Babakan Irigasi No.280 Bandung untuk menyetok persediaan frozen food Anda!",
+      "featuredImage": "/images/Plizzeat 6.jpg",
+      "author": "Quality Control",
+      "category": "Daftar Sehat",
+      "tags": [
+        "frozen dimsum",
+        "freezer tips",
+        "bandung kuliner"
+      ],
+      "createdAt": "2026-06-03T11:20:00Z",
+      "seoTitle": "Cara Menyimpan Dimsum Beku Awet Alami - Plizzeat",
+      "seoDescription": "Penasaran bagaimana menyimpan frozen dimsum buatan rumah awet hingga 3 bulan tanpa bahan pengawet kimia? Pelajari caranya di sini."
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "productId": "prod-9",
+      "customerName": "Fajar Santosa",
+      "rating": 5,
+      "comment": "Gila kenyalnya pas banget, rasa ayamnya gurih premium no kaleng-kaleng. Selalu langganan di Babakan Irigasi!",
+      "createdAt": "2026-06-05T12:00:00Z"
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat-1",
+      "name": "Daging Dada Ayam Giling",
+      "stock": 32.88,
+      "unit": "kg",
+      "lowStockAlert": 5
+    },
+    {
+      "id": "mat-2",
+      "name": "Udang Segar Kupas",
+      "stock": 53.2,
+      "unit": "kg",
+      "lowStockAlert": 3
+    },
+    {
+      "id": "mat-3",
+      "name": "Kulit Pangsit/Siomay Premium",
+      "stock": 2400,
+      "unit": "pcs",
+      "lowStockAlert": 300
+    },
+    {
+      "id": "mat-4",
+      "name": "Tepung Tapioka Halus",
+      "stock": 48,
+      "unit": "kg",
+      "lowStockAlert": 10
+    },
+    {
+      "id": "mat-5",
+      "name": "Keju Mozzarella Block",
+      "stock": 10.48,
+      "unit": "kg",
+      "lowStockAlert": 1.5
+    }
+  ],
+  "movements": [
+    {
+      "id": "mov-1",
+      "materialId": "mat-1",
+      "type": "in",
+      "quantity": 20,
+      "notes": "Kiriman dari supplier ayam potong segar",
+      "createdAt": "2026-06-05T07:00:00Z"
+    },
+    {
+      "id": "mov-2",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.05,
+      "notes": "Produksi Siomay Dimsum (Isi 4) order INV-2026-0003",
+      "createdAt": "2026-06-08T04:42:59.898Z"
+    },
+    {
+      "id": "mov-3",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Regular Lava Dimsum (Isi 6) order INV-2026-0003",
+      "createdAt": "2026-06-08T04:42:59.898Z"
+    },
+    {
+      "id": "mov-4",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.16,
+      "notes": "Produksi Large Mentai Dimsum (Isi 16) order INV-2026-0004",
+      "createdAt": "2026-06-08T04:44:38.245Z"
+    },
+    {
+      "id": "mov-5",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.44999999999999996,
+      "notes": "Produksi Small Mentai Dimsum (Isi 3) order INV-2026-0005",
+      "createdAt": "2026-06-08T05:00:59.818Z"
+    },
+    {
+      "id": "mov-6",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0006",
+      "createdAt": "2026-06-08T05:07:38.439Z"
+    },
+    {
+      "id": "mov-7",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.48,
+      "notes": "Produksi Large Mentai Dimsum (Isi 16) order INV-2026-0006",
+      "createdAt": "2026-06-08T05:07:38.439Z"
+    },
+    {
+      "id": "mov-8",
+      "materialId": "mat-5",
+      "type": "in",
+      "quantity": 6,
+      "notes": "Penyesuaian manual stock oleh Admin",
+      "createdAt": "2026-06-08T05:47:11.279Z"
+    },
+    {
+      "id": "mov-9",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.12,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0007",
+      "createdAt": "2026-06-08T08:06:33.433Z"
+    },
+    {
+      "id": "mov-10",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0007",
+      "createdAt": "2026-06-08T08:06:33.433Z"
+    },
+    {
+      "id": "mov-11",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.12,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0008",
+      "createdAt": "2026-06-08T08:06:44.827Z"
+    },
+    {
+      "id": "mov-12",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0008",
+      "createdAt": "2026-06-08T08:06:44.827Z"
+    },
+    {
+      "id": "mov-13",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.12,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0009",
+      "createdAt": "2026-06-08T08:06:47.337Z"
+    },
+    {
+      "id": "mov-14",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0009",
+      "createdAt": "2026-06-08T08:06:47.337Z"
+    },
+    {
+      "id": "mov-15",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.12,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0010",
+      "createdAt": "2026-06-08T08:06:49.449Z"
+    },
+    {
+      "id": "mov-16",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0010",
+      "createdAt": "2026-06-08T08:06:49.449Z"
+    },
+    {
+      "id": "mov-17",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.12,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0011",
+      "createdAt": "2026-06-08T08:07:29.888Z"
+    },
+    {
+      "id": "mov-18",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0011",
+      "createdAt": "2026-06-08T08:07:29.888Z"
+    },
+    {
+      "id": "mov-19",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.12,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0012",
+      "createdAt": "2026-06-08T08:07:47.784Z"
+    },
+    {
+      "id": "mov-20",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0012",
+      "createdAt": "2026-06-08T08:07:47.784Z"
+    },
+    {
+      "id": "mov-21",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0013",
+      "createdAt": "2026-06-08T08:22:44.429Z"
+    },
+    {
+      "id": "mov-1780909460162-316",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.03,
+      "notes": "Produksi Small Mentai Dimsum (Isi 3) order INV-2026-0014",
+      "createdAt": "2026-06-08T09:04:20.162Z"
+    },
+    {
+      "id": "mov-1780909785304-830",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.03,
+      "notes": "Produksi Small Mentai Dimsum (Isi 3) order INV-2026-0015",
+      "createdAt": "2026-06-08T09:09:45.304Z"
+    },
+    {
+      "id": "mov-1780910122279-825",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0016",
+      "createdAt": "2026-06-08T09:15:22.279Z"
+    },
+    {
+      "id": "mov-1780910122279-226",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.16,
+      "notes": "Produksi Large Mentai Dimsum (Isi 16) order INV-2026-0016",
+      "createdAt": "2026-06-08T09:15:22.279Z"
+    },
+    {
+      "id": "mov-1780910122279-735",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.03,
+      "notes": "Produksi Small Lava Dimsum (Isi 3) order INV-2026-0016",
+      "createdAt": "2026-06-08T09:15:22.279Z"
+    },
+    {
+      "id": "mov-1780910883773-972",
+      "materialId": "mat-1",
+      "type": "in",
+      "quantity": 0.06,
+      "notes": "Pembatalan stok Regular Mentai Dimsum (Isi 6) order INV-2026-0016",
+      "createdAt": "2026-06-08T09:28:03.773Z"
+    },
+    {
+      "id": "mov-1780910883773-930",
+      "materialId": "mat-1",
+      "type": "in",
+      "quantity": 0.16,
+      "notes": "Pembatalan stok Large Mentai Dimsum (Isi 16) order INV-2026-0016",
+      "createdAt": "2026-06-08T09:28:03.773Z"
+    },
+    {
+      "id": "mov-1780910883773-521",
+      "materialId": "mat-1",
+      "type": "in",
+      "quantity": 0.03,
+      "notes": "Pembatalan stok Small Lava Dimsum (Isi 3) order INV-2026-0016",
+      "createdAt": "2026-06-08T09:28:03.773Z"
+    },
+    {
+      "id": "mov-1780910933616-872",
+      "materialId": "mat-1",
+      "type": "in",
+      "quantity": 0.03,
+      "notes": "Pembatalan stok Small Mentai Dimsum (Isi 3) order INV-2026-0014",
+      "createdAt": "2026-06-08T09:28:53.616Z"
+    },
+    {
+      "id": "mov-1780911148694-356",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.03,
+      "notes": "Produksi Small Mentai Dimsum (Isi 3) order INV-2026-0017",
+      "createdAt": "2026-06-08T09:32:28.694Z"
+    },
+    {
+      "id": "mov-1780911238011-671",
+      "materialId": "mat-1",
+      "type": "in",
+      "quantity": 0.05,
+      "notes": "Pembatalan stok Siomay Dimsum (Isi 4) order INV-2026-0003",
+      "createdAt": "2026-06-08T09:33:58.011Z"
+    },
+    {
+      "id": "mov-1780911238011-865",
+      "materialId": "mat-1",
+      "type": "in",
+      "quantity": 0.06,
+      "notes": "Pembatalan stok Regular Lava Dimsum (Isi 6) order INV-2026-0003",
+      "createdAt": "2026-06-08T09:33:58.011Z"
+    },
+    {
+      "id": "mov-1780911246476-972",
+      "materialId": "mat-1",
+      "type": "in",
+      "quantity": 0.16,
+      "notes": "Pembatalan stok Large Mentai Dimsum (Isi 16) order INV-2026-0004",
+      "createdAt": "2026-06-08T09:34:06.476Z"
+    },
+    {
+      "id": "mov-1780911251487-558",
+      "materialId": "mat-1",
+      "type": "in",
+      "quantity": 0.44999999999999996,
+      "notes": "Pembatalan stok Small Mentai Dimsum (Isi 3) order INV-2026-0005",
+      "createdAt": "2026-06-08T09:34:11.487Z"
+    },
+    {
+      "id": "mov-1780911325584-312",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.12,
+      "notes": "Produksi Small Mentai Dimsum (Isi 3) order INV-2026-0018",
+      "createdAt": "2026-06-08T09:35:25.584Z"
+    },
+    {
+      "id": "mov-1780911325584-219",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.12,
+      "notes": "Produksi Regular Mentai Dimsum (Isi 6) order INV-2026-0018",
+      "createdAt": "2026-06-08T09:35:25.584Z"
+    },
+    {
+      "id": "mov-1780911325584-869",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.64,
+      "notes": "Produksi Large Mentai Dimsum (Isi 16) order INV-2026-0018",
+      "createdAt": "2026-06-08T09:35:25.584Z"
+    },
+    {
+      "id": "mov-1780911325584-751",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.18,
+      "notes": "Produksi Small Lava Dimsum (Isi 3) order INV-2026-0018",
+      "createdAt": "2026-06-08T09:35:25.585Z"
+    },
+    {
+      "id": "mov-1780911325585-800",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.64,
+      "notes": "Produksi Large Mentai Mix Lava (Isi 16) order INV-2026-0018",
+      "createdAt": "2026-06-08T09:35:25.585Z"
+    },
+    {
+      "id": "mov-1780911325585-132",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.18,
+      "notes": "Produksi Regular Mentai Mix Lava (Isi 6) order INV-2026-0018",
+      "createdAt": "2026-06-08T09:35:25.585Z"
+    },
+    {
+      "id": "mov-1780911325585-813",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.16,
+      "notes": "Produksi Large Lava Dimsum (Isi 16) order INV-2026-0018",
+      "createdAt": "2026-06-08T09:35:25.585Z"
+    },
+    {
+      "id": "mov-1780911325585-964",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Regular Lava Dimsum (Isi 6) order INV-2026-0018",
+      "createdAt": "2026-06-08T09:35:25.585Z"
+    },
+    {
+      "id": "mov-1780911325585-754",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.05,
+      "notes": "Produksi Siomay Dimsum (Isi 4) order INV-2026-0018",
+      "createdAt": "2026-06-08T09:35:25.585Z"
+    },
+    {
+      "id": "mov-1780911325585-165",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.16,
+      "notes": "Produksi Birthday Treat Dimsum Large order INV-2026-0018",
+      "createdAt": "2026-06-08T09:35:25.585Z"
+    },
+    {
+      "id": "mov-1780911718287-651",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.03,
+      "notes": "Produksi Small Mentai Dimsum (Isi 3) order INV-2026-0019",
+      "createdAt": "2026-06-08T09:41:58.287Z"
+    },
+    {
+      "id": "mov-1780911718287-921",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.16,
+      "notes": "Produksi Large Mentai Dimsum (Isi 16) order INV-2026-0019",
+      "createdAt": "2026-06-08T09:41:58.287Z"
+    },
+    {
+      "id": "mov-1780977970407-473",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.16,
+      "notes": "Produksi Birthday Treat Dimsum Large order INV-2026-0020",
+      "createdAt": "2026-06-09T04:06:10.407Z"
+    },
+    {
+      "id": "mov-1780978250680-912",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.03,
+      "notes": "Produksi Small Mentai Dimsum (Isi 3) order INV-2026-0021",
+      "createdAt": "2026-06-09T04:10:50.680Z"
+    },
+    {
+      "id": "mov-1780982015710-207",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.48,
+      "notes": "Produksi Birthday Treat Dimsum Large order INV-2026-0022",
+      "createdAt": "2026-06-09T05:13:35.710Z"
+    },
+    {
+      "id": "mov-1780982015710-773",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.05,
+      "notes": "Produksi Siomay Dimsum (Isi 4) order INV-2026-0022",
+      "createdAt": "2026-06-09T05:13:35.710Z"
+    },
+    {
+      "id": "mov-1780982015710-226",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Regular Lava Dimsum (Isi 6) order INV-2026-0022",
+      "createdAt": "2026-06-09T05:13:35.710Z"
+    },
+    {
+      "id": "mov-1780982015710-92",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.64,
+      "notes": "Produksi Large Lava Dimsum (Isi 16) order INV-2026-0022",
+      "createdAt": "2026-06-09T05:13:35.710Z"
+    },
+    {
+      "id": "mov-1780983363639-747",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Small Lava Dimsum (Isi 3) order INV-2026-0023",
+      "createdAt": "2026-06-09T05:36:03.639Z"
+    },
+    {
+      "id": "mov-1780983422977-60",
+      "materialId": "mat-1",
+      "type": "in",
+      "quantity": 0.16,
+      "notes": "Pembatalan stok Birthday Treat Dimsum Large order INV-2026-0020",
+      "createdAt": "2026-06-09T05:37:02.977Z"
+    },
+    {
+      "id": "mov-56",
+      "materialId": "mat-3",
+      "type": "in",
+      "quantity": 1200,
+      "notes": "Penyesuaian manual stock oleh Admin",
+      "createdAt": "2026-06-09T05:40:47.624Z"
+    },
+    {
+      "id": "mov-57",
+      "materialId": "mat-4",
+      "type": "in",
+      "quantity": 23,
+      "notes": "Penyesuaian manual stock oleh Admin",
+      "createdAt": "2026-06-09T05:40:50.876Z"
+    },
+    {
+      "id": "mov-58",
+      "materialId": "mat-1",
+      "type": "in",
+      "quantity": 23,
+      "notes": "Penyesuaian manual stock oleh Admin",
+      "createdAt": "2026-06-09T05:40:53.518Z"
+    },
+    {
+      "id": "mov-59",
+      "materialId": "mat-2",
+      "type": "in",
+      "quantity": 45,
+      "notes": "Penyesuaian manual stock oleh Admin",
+      "createdAt": "2026-06-09T05:40:56.302Z"
+    },
+    {
+      "id": "mov-1780983693339-325",
+      "materialId": "mat-1",
+      "type": "out",
+      "quantity": 0.06,
+      "notes": "Produksi Regular Lava Dimsum (Isi 6) order INV-2026-0024",
+      "createdAt": "2026-06-09T05:41:33.339Z"
+    },
+    {
+      "id": "mov-1780983693339-681",
+      "materialId": "mat-5",
+      "type": "out",
+      "quantity": 0.02,
+      "notes": "Keju Mozzarella untuk Regular Lava Dimsum (Isi 6) order INV-2026-0024",
+      "createdAt": "2026-06-09T05:41:33.339Z"
+    }
+  ],
+  "customers": [
+    {
+      "name": "Owner Plizzeat",
+      "phone": "085703810695",
+      "email": "owner@plizzeat.com",
+      "role": "owner",
+      "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "wishlist": [],
+      "draftOrders": []
+    },
+    {
+      "name": "Admin Plizzeat",
+      "phone": "081122223333",
+      "email": "admin@plizzeat.com",
+      "role": "admin",
+      "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "wishlist": [],
+      "draftOrders": []
+    },
+    {
+      "name": "Rifky Zufari",
+      "phone": "085799998888",
+      "email": "rifky.zufari@mhs.itenas.ac.id",
+      "role": "customer",
+      "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "wishlist": [],
+      "draftOrders": []
+    },
+    {
+      "name": "alex",
+      "phone": "9868762387468",
+      "email": "alex@gmail.com",
+      "role": "admin",
+      "password": "4135aa9dc1b842a653dea846903ddb95bfb8c5a10c504a7fa16e10bc31d1fdf0",
+      "wishlist": [],
+      "draftOrders": []
+    },
+    {
+      "name": "Alex",
+      "phone": "085703810695",
+      "email": "Alexaja@gmail.com",
+      "role": "customer",
+      "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "wishlist": [],
+      "draftOrders": []
+    }
+  ],
+  "systemSettings": {
+    "id": "settings-1",
+    "siteName": "Plizzeat Dimsum",
+    "description": "Dimsum Premium No. 1 di Bandung",
+    "maintenanceMode": false,
+    "orderDirectWA": true,
+    "waNumber": "085703810695"
+  },
+  "auditLogs": [
+    {
+      "id": "audit-1780986504245-220",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T06:28:24.245Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780986489039-680",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T06:28:09.039Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780986475201-70",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T06:27:55.201Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780986350021-704",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T06:25:50.021Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780986334957-362",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T06:25:34.957Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780986326810-189",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T06:25:26.810Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780986020171-856",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T06:20:20.171Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780983670172-699",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T05:41:10.172Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780983619452-108",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T05:40:19.452Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780983603125-791",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T05:40:03.125Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780983590966-895",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T05:39:50.966Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780983472678-129",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T05:37:52.678Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780983452183-700",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T05:37:32.183Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780983427400-752",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T05:37:07.400Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780983382577-613",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T05:36:22.577Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780983350322-651",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T05:35:50.322Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780981996065-763",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T05:13:16.065Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780978517100-804",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T04:15:17.100Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780977938471-176",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-09T04:05:38.471Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780931930208-479",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T15:18:50.209Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780918604013-848",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T11:36:44.013Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780918592590-863",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T11:36:32.590Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780916846389-495",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T11:07:26.389Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780916412733-709",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T11:00:12.733Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780911876053-363",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:44:36.053Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780911648169-702",
+      "userId": "Alexaja@gmail.com",
+      "userName": "Alex",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:40:48.169Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780911333200-615",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:35:33.200Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780911277490-204",
+      "userId": "Alexaja@gmail.com",
+      "userName": "Alex",
+      "userRole": "customer",
+      "action": "REGISTER_SUCCESS",
+      "details": "Successfully registered regular customer account",
+      "timestamp": "2026-06-08T09:34:37.490Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780911188545-29",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:33:08.545Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780911148665-499",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:32:28.665Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780911148653-38",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:32:28.653Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780911148627-134",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:32:28.627Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780911137170-676",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:32:17.170Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780911091842-717",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:31:31.842Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780911091797-838",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:31:31.797Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780911009494-48",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:30:09.494Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910963578-514",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:29:23.578Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910958013-247",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:29:18.013Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910894952-45",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:28:14.952Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910894916-963",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:28:14.916Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910856828-312",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:27:36.828Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910778643-950",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:26:18.643Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910750765-565",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:25:50.765Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910711762-721",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:25:11.762Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910705293-765",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:25:05.293Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910660407-496",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:24:20.407Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910338941-273",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:18:58.941Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910232695-728",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:17:12.695Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910199285-271",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:16:39.285Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910132090-13",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:15:32.090Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780910105513-230",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:15:05.513Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780909785293-965",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:09:45.293Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780909460150-243",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T09:04:20.150Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780909116871-645",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:58:36.871Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780909096543-13",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:58:16.543Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780909071107-951",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:57:51.107Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780908846137-989",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:54:06.137Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780908645831-102",
+      "userId": "admin@plizzeat.com",
+      "userName": "Admin Plizzeat",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:50:45.831Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780908625985-865",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:50:25.985Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780908600726-786",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:50:00.726Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780907632622-216",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:33:52.622Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780907581140-40",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:33:01.140Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780907514798-713",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:31:54.798Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780907414048-470",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:30:14.048Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780907038864-747",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:23:58.864Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780907018580-904",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:23:38.580Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780906998919-54",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:23:18.919Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780906936157-116",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:22:16.157Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780906783946-70",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:19:43.946Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780906603774-42",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:16:43.774Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780906183053-758",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:09:43.053Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780905927785-805",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T08:05:27.785Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780905149548-764",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T07:52:29.548Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780904303813-53",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T07:38:23.813Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780903680474-154",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T07:28:00.474Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780903655631-118",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T07:27:35.631Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780902152422-601",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T07:02:32.422Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780901957861-17",
+      "userId": "alex@gmail.com",
+      "userName": "alex",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T06:59:17.861Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780901718121-366",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T06:55:18.121Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780901686592-747",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T06:54:46.592Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780901671737-89",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T06:54:31.737Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780897922470-404",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T05:52:02.470Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780897644488-414",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T05:47:24.488Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780897560310-990",
+      "userId": "alex@gmail.com",
+      "userName": "alex",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T05:46:00.310Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780897460059-602",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T05:44:20.059Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780897427019-48",
+      "userId": "alex@gmail.com",
+      "userName": "alex",
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T05:43:47.019Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780897405297-78",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "CREATE_ADMIN",
+      "details": "Created admin account: alex@gmail.com",
+      "timestamp": "2026-06-08T05:43:25.297Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780896983850-803",
+      "userId": "owner@plizzeat.com",
+      "userName": "Owner Plizzeat",
+      "userRole": "owner",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T05:36:23.850Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780896938148-863",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T05:35:38.148Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780896049906-967",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T05:20:49.906Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780895204557-705",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T05:06:44.557Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780894838162-825",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T05:00:38.162Z",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "audit-1780893211323-128",
+      "userId": "rifky.zufari@mhs.itenas.ac.id",
+      "userName": "Rifky Zufari",
+      "userRole": "customer",
+      "action": "LOGIN_SUCCESS",
+      "details": "User login successfully",
+      "timestamp": "2026-06-08T04:33:31.323Z",
+      "ip": "127.0.0.1"
+    }
+  ]
+}

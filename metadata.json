@@ -1,0 +1,6 @@
+{
+  "name": "Plizzeat Dimsum",
+  "description": "Premium Dimsum Ordering & Business Management Platform for Plizzeat Bandung",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

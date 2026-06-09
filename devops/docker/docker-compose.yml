@@ -1,0 +1,61 @@
+# path: /devops/docker/docker-compose.yml
+# description: Cohesive Docker-Compose orchestration running PostgreSQL/MySQL, the FastAPI backend api, and Nginx frontend.
+
+version: '3.8'
+
+services:
+  # MySQL transactional database storage
+  database:
+    image: mysql:8.0
+    container_name: plizzeat_mysql_db
+    restart: always
+    environment:
+      MYSQL_DATABASE: plizzeat_db
+      MYSQL_USER: plizzeat_user
+      MYSQL_PASSWORD: plizzeat_pass
+      MYSQL_ROOT_PASSWORD: plizzeat_root_pass
+    ports:
+      - "3306:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+      - ../database/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+    networks:
+      - plizzeat_network
+
+  # Python FastAPI backend Application
+  backend:
+    build:
+      context: ../backend_fastapi
+      dockerfile: ../docker/Dockerfile-backend
+    container_name: plizzeat_api_backend
+    restart: always
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=mysql+pymysql://plizzeat_user:plizzeat_pass@database:3306/plizzeat_db
+      - SECRET_KEY=PLIZZEAT_SUPER_DUPER_SECRET_KEY_BANDUNG
+    depends_on:
+      - database
+    networks:
+      - plizzeat_network
+
+  # Nginx Frontend Serving Application
+  frontend:
+    build:
+      context: ../../
+      dockerfile: ./devops/docker/Dockerfile-frontend
+    container_name: plizzeat_web_client
+    restart: always
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - plizzeat_network
+
+volumes:
+  db_data:
+
+networks:
+  plizzeat_network:
+    driver: bridge

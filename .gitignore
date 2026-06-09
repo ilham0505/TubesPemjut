@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+coverage/
+
+# Environment
+.env*
+!.env.example
+
+# Logs
+*.log
+
+# Screenshots
+screenshots/
+
+# Audit
+backend-audit-report.md
+frontend-audit-report.md
+route-audit-report.json
+
+# Debug
+BackendDebug.py
+FrontendDebug.py
+
+# Dokumentasi Internal
+dokumentasi-kode-00-ringkasan-arsitektur.md
+dokumentasi-kode-01-frontend-routing-state.md
+dokumentasi-kode-02-customer-cart-checkout.md
+dokumentasi-kode-03-dashboard-role.md
+dokumentasi-kode-04-backend-api-database.md
+dokumentasi-kode-05-komponen-view-utils.md
+dokumentasi-kode-06-panduan-presentasi-qa.md
+
+flowchart-admin.md
+flowchart-alur-sistem.md
+flowchart-customer.md
+flowchart-owner.md

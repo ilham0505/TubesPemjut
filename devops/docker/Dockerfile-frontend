@@ -1,0 +1,18 @@
+# path: /devops/docker/Dockerfile-frontend
+# description: Productive Dockerfile compiling and building React Vite SPA static assets behind standard safe Nginx server.
+
+# 1. Build Layer
+FROM node:20-alpine AS build
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci
+COPY . .
+RUN npm run build
+
+# 2. Production Stage
+FROM nginx:1.25-alpine
+COPY --from=build /app/dist /usr/share/nginx/html
+COPY --from=build /app/public/sitemap.xml /usr/share/nginx/html/sitemap.xml
+COPY --from=build /app/public/robots.txt /usr/share/nginx/html/robots.txt
+EXPOSE 80
+CMD ["nginx", "-g", "daemon off;"]

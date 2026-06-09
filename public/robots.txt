@@ -1,0 +1,12 @@
+# robots.txt for Plizzeat Bandung Dimsum Restaurant
+User-agent: *
+Allow: /
+Allow: /menu
+Allow: /categories
+Allow: /blog
+Allow: /about
+Allow: /contact
+Allow: /faq
+
+# Host-specific sitemap linkage
+Sitemap: https://plizzeat.com/sitemap.xml
